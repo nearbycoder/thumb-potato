@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T09:40:08Z",
+ "updated": "2026-11-30T09:38:11Z",
  "platforms": {
-  "switch2": 211,
+  "switch2": 212,
   "switch": 1200,
-  "ps5": 1140,
+  "ps5": 1142,
   "ps4": 1200,
-  "xbox-series": 1153,
+  "xbox-series": 1155,
   "xbox-one": 1200,
   "pc": 1200,
   "mac": 1200,
